@@ -2,7 +2,7 @@
 
 **ActiveRecord/REST**
 + Lecture Outline
-+ Activity - Ask students to make a chart of routes and their associated AR actions
++ [Sinatra REST Activity](https://github.com/leighsn/web-instructor-guide/blob/master/Sinatra/rest-activity.md) - Students create a chart of routes and their associated AR actions
 
 **Forms**
 
