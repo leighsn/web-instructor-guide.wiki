@@ -12,4 +12,4 @@
 + Lecture Outline
 
 **General Sinatra**
-+ [Discussion Questions - CRUD, Routing, Domain Modeling, REST](https://github.com/leighsn/web-instructor-guide/wiki/Sinatra-Discussion-Questions)
++ [Discussion Questions - CRUD, Routing, Domain Modeling, REST](https://github.com/leighsn/web-instructor-guide/blob/master/Sinatra/Discussion-questions-routing-crud-rest.md)
