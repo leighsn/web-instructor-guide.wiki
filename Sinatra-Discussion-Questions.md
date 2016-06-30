@@ -1,4 +1,4 @@
-# Week 4, Day 4 Discussion Questions
+### Sinatra Discussion Questions - CRUD, REST, Routes, Domain Modeling
 
 Take 30 minutes to discuss the following questions with your table group. 
 
