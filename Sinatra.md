@@ -1,8 +1,8 @@
 ## Units
 
-**REST**
+**ActiveRecord/REST**
 + Lecture Outline
-+ 
++ Activity - Ask students to make a chart of routes and their associated AR actions
 
 **Forms**
 
