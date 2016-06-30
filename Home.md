@@ -1,6 +1,3 @@
-# Welcome to the Flatiron Web Instructor Wiki
-
-
 # Web Instructor Guide
 ---
 ### Overview
