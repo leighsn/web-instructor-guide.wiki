@@ -1,6 +1,11 @@
 ## Units
 
+**REST**
++ Lecture Outline
+
 **Forms**
 
-**Nested Forms with Checkboxes**
+
+
+**Nested Forms**
 + Lecture Outline
