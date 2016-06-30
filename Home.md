@@ -18,7 +18,7 @@ This is a guide for the Flatiron Instructor team that outlines curriculum for th
 
 #### [Rack](https://github.com/leighsn/web-instructor-guide/blob/master/Rack/Rack.md)
 
-#### [Sinatra](https://github.com/leighsn/web-instructor-guide/blob/master/Sinatra/Sinatra.md)
+#### [Sinatra](https://github.com/leighsn/web-instructor-guide/wiki/Sinatra)
 
 #### [Rails](https://github.com/leighsn/web-instructor-guide/blob/master/Rails/Rails.md)
 
